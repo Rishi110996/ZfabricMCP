@@ -26,6 +26,9 @@ target-version = "py311"
 asyncio_mode = "auto"
 testpaths = ["tests"]
 
+[tool.setuptools]
+py-modules = ["config", "client", "server"]
+
 [build-system]
 requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
